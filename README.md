@@ -1,7 +1,6 @@
 # Hi, I'm Phan Raksmey 👋
 
-I'm a beginner programmer from Phnom Penh, Cambodia 🇰🇭, learning C# and
-looking for a remote internship to build real-world experience.
+I'm a programmer from Phnom Penh, Cambodia, learning C# and building AI applications with Gemini API and Firebase.
 
 ## 🌱 What I'm learning
 - C# and .NET fundamentals
